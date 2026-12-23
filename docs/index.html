@@ -10,147 +10,157 @@
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f5f5f5;
+            line-height: 1.7;
+            color: #2c3e50;
+            background-color: #f5f7fa;
             padding: 20px;
         }
-        
+
         .container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
-            background: white;
+            background: #ffffff;
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
         }
-        
+
         .language-switcher {
             text-align: right;
             margin-bottom: 20px;
             padding-bottom: 15px;
-            border-bottom: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e8edf2;
         }
-        
+
         .language-switcher button {
             background: none;
-            border: 1px solid #3498db;
-            color: #3498db;
-            padding: 8px 16px;
-            margin-left: 10px;
-            border-radius: 4px;
+            border: 1px solid #007AFF;
+            color: #007AFF;
+            padding: 7px 16px;
+            margin-left: 8px;
+            border-radius: 999px;
             cursor: pointer;
             font-size: 14px;
-            transition: all 0.3s;
+            font-weight: 500;
+            transition: all 0.2s;
         }
-        
-        .language-switcher button:hover {
-            background: #3498db;
-            color: white;
-        }
-        
+
+        .language-switcher button:hover,
         .language-switcher button.active {
-            background: #3498db;
-            color: white;
+            background: #007AFF;
+            color: #ffffff;
         }
-        
+
         h1 {
-            color: #2c3e50;
-            margin-bottom: 10px;
+            color: #1a2433;
+            margin-bottom: 8px;
             font-size: 28px;
         }
-        
+
         .last-updated {
-            color: #7f8c8d;
+            color: #6b7a8c;
             font-size: 14px;
-            margin-bottom: 30px;
+            margin-bottom: 28px;
         }
-        
+
         h2 {
-            color: #34495e;
+            color: #1e2d3d;
             margin-top: 30px;
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             font-size: 20px;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 5px;
+            border-bottom: 2px solid #007AFF;
+            padding-bottom: 6px;
         }
-        
+
         h3 {
-            color: #34495e;
-            margin-top: 20px;
-            margin-bottom: 10px;
+            color: #2c3e50;
+            margin-top: 18px;
+            margin-bottom: 8px;
             font-size: 16px;
         }
-        
+
         p {
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             text-align: justify;
         }
-        
+
         ul {
             margin-left: 20px;
-            margin-bottom: 15px;
+            margin-bottom: 14px;
         }
-        
+
         li {
             margin-bottom: 8px;
         }
-        
+
+        .highlight-box {
+            background-color: #f0f7ff;
+            border-left: 4px solid #007AFF;
+            padding: 14px 18px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+
         .contact-info {
-            background-color: #ecf0f1;
+            background-color: #f5f7fa;
             padding: 20px;
-            border-radius: 5px;
+            border-radius: 10px;
             margin-top: 30px;
         }
-        
+
         .contact-info h3 {
-            color: #2c3e50;
+            color: #1a2433;
+            margin-top: 0;
             margin-bottom: 10px;
         }
-        
+
         .contact-info p {
-            margin-bottom: 5px;
+            margin-bottom: 6px;
         }
-        
+
         .contact-info a {
-            color: #3498db;
+            color: #007AFF;
             text-decoration: none;
         }
-        
+
         .contact-info a:hover {
             text-decoration: underline;
         }
-        
+
         .lang-zh {
             display: block;
         }
-        
+
         .lang-en {
             display: none;
         }
-        
+
         @media (max-width: 600px) {
-            .container {
-                padding: 20px;
+            body {
+                padding: 12px;
             }
-            
+
+            .container {
+                padding: 22px;
+            }
+
             h1 {
                 font-size: 24px;
             }
-            
+
             h2 {
                 font-size: 18px;
             }
-            
+
             .language-switcher {
                 text-align: center;
             }
-            
+
             .language-switcher button {
-                margin: 5px;
+                margin: 4px;
             }
         }
     </style>
@@ -161,533 +171,185 @@
             <button onclick="switchLanguage('zh')" id="btn-zh" class="active">中文</button>
             <button onclick="switchLanguage('en')" id="btn-en">English</button>
         </div>
-        
+
         <!-- 中文版本 -->
         <div id="content-zh" class="lang-zh">
-            <h1>隐私政策</h1>
-            <p class="last-updated">最后更新：2026年1月</p>
-            
+            <h1>Litto 隐私政策</h1>
+            <p class="last-updated">最后更新：2026年12月（适用版本：Litto 2.0 及以上）</p>
+
+            <div class="highlight-box">
+                <strong>核心承诺：</strong>Litto 坚持“本地优先、隐私至上”。使用本应用无需注册账号，我们不设立收集个人数据的自有服务器，不会出售、出租或向任何第三方共享您的个人信息，也不接入任何第三方广告或追踪 SDK。
+            </div>
+
             <h2>引言</h2>
-            <p>欢迎使用 Litto（以下简称"本应用"或"我们"）。我们非常重视您的隐私权，并致力于保护您的个人信息。本隐私政策详细说明我们如何收集、使用、存储和保护您的个人信息。</p>
-            
-            <h2>1. 我们收集的信息</h2>
-            
-            <h3>1.1 您主动提供的信息：</h3>
+            <p>欢迎使用 Litto（以下简称“本应用”或“我们”）。我们非常重视您的隐私权。本隐私政策详细说明本应用在您使用专注计时、统计洞察、应用屏蔽、桌面小组件与云同步等功能时如何处理您的数据与系统权限。</p>
+
+            <h2>1. 我们处理的信息</h2>
+
+            <h3>1.1 您在应用内主动创建的数据（仅存本机或您的个人 iCloud）：</h3>
             <ul>
-                <li><strong>专注记录：</strong>包括专注时长、开始时间、结束时间、标签信息</li>
-                <li><strong>专注计划：</strong>包括计划名称、时长、重复模式、标签关联</li>
-                <li><strong>标签和习惯：</strong>包括标签名称、颜色、创建时间</li>
-                <li><strong>应用设置：</strong>包括主题选择、语言偏好、通知设置</li>
-                <li><strong>用户配置（可选）：</strong>如果您使用 Sign in with Apple，我们会收集：
-                    <ul>
-                        <li>Apple ID 标识符（匿名）</li>
-                        <li>显示名称（如果您选择共享）</li>
-                        <li>邮箱地址（如果您选择共享）</li>
-                    </ul>
-                </li>
+                <li><strong>专注记录：</strong>包括专注时长、起止时间、完成状态、计时模式（倒计时/正计时/番茄钟）及关联标签信息。</li>
+                <li><strong>专注计划：</strong>包括计划名称、计划类型、设定时长、番茄轮次、重复周期及关联标签。</li>
+                <li><strong>标签管理：</strong>包括自定义标签名称、颜色与图标。</li>
+                <li><strong>个人资料（可选）：</strong>您在本地设置的显示名称和头像图片。</li>
+                <li><strong>应用偏好设置：</strong>包括主题配色、浅色/深色外观、材质风格、语言选择、白噪音音量、通知与屏幕常亮偏好。</li>
             </ul>
-            
-            <h3>1.2 自动收集的信息：</h3>
+
+            <h3>1.2 我们不收集的信息：</h3>
             <ul>
-                <li><strong>设备信息：</strong>
-                    <ul>
-                        <li>设备型号（如 iPhone 15 Pro）</li>
-                        <li>操作系统版本（如 iOS 17.0）</li>
-                        <li>设备标识符（用于未登录用户的临时识别）</li>
-                    </ul>
-                </li>
-                <li><strong>应用使用统计：</strong>
-                    <ul>
-                        <li>功能使用频率</li>
-                        <li>崩溃报告</li>
-                        <li>性能指标</li>
-                        <li>仅用于改进应用性能和用户体验</li>
-                    </ul>
-                </li>
+                <li>我们<strong>不会</strong>收集您的真实姓名、手机号、邮箱、通讯录、精准定位或支付卡号。</li>
+                <li>我们<strong>不会</strong>将您的专注数据、头像或任何使用记录上传至开发者自建服务器。</li>
+                <li>我们<strong>不会</strong>追踪您的跨应用行为，也不向广告商或数据经纪商提供任何数据。</li>
             </ul>
-            
-            <h3>1.3 通过第三方服务收集的信息：</h3>
+
+            <h2>2. 系统权限说明</h2>
+            <p>本应用仅在您主动开启对应功能时请求以下系统权限，您可随时在 iOS/iPadOS 系统「设置」中撤回授权：</p>
             <ul>
-                <li><strong>Apple Sign In：</strong>如果您使用 Sign in with Apple，我们会收到 Apple 提供的匿名标识符</li>
-                <li><strong>iCloud（可选）：</strong>如果您启用 iCloud 同步，数据会存储在您的 iCloud 账户中</li>
+                <li><strong>屏幕使用时间（Screen Time / Family Controls，可选，PLUS 会员功能）：</strong>用于在专注期间屏蔽您主动选择的干扰应用、分类或网站，并在专注结束或番茄休息阶段自动解除屏蔽。该权限完全由 Apple 系统框架（FamilyControls、ManagedSettings、DeviceActivity）在设备本地安全执行，<strong>我们无法获取、读取或上传您设备上安装的应用列表、网站访问记录或屏幕使用数据</strong>。</li>
+                <li><strong>通知权限（可选）：</strong>仅用于在本地推送专注完成、番茄轮次切换与休息结束提醒，不发送营销推送。</li>
+                <li><strong>相册读取（PhotosPicker，可选）：</strong>仅在您主动点击更换个人头像时，读取您单次选中的一张图片并保存于设备本地。</li>
             </ul>
-            
-            <h2>2. 信息使用目的</h2>
-            <p>我们收集您的信息仅用于以下目的：</p>
+
+            <h2>3. 数据存储、同步与备份</h2>
+
+            <h3>3.1 本地存储：</h3>
             <ul>
-                <li>提供专注计时和统计功能</li>
-                <li>同步您的数据到云端（如果您选择使用同步功能）</li>
-                <li>改进应用功能和用户体验</li>
-                <li>提供技术支持和客户服务</li>
-                <li>遵守法律法规要求</li>
+                <li>您的所有专注记录、计划、标签与设置均优先保存在您的设备本地（基于 Apple SwiftData 与 App Group 沙盒容器，仅用于主应用、桌面小组件、灵动岛及屏幕时间扩展之间的数据共享）。</li>
             </ul>
-            
-            <h2>3. 信息共享</h2>
-            <p>我们承诺不会出售、出租或以其他方式向第三方披露您的个人信息，除非：</p>
+
+            <h3>3.2 iCloud 自动同步（可选，PLUS 会员功能）：</h3>
             <ul>
-                <li>获得您的明确同意</li>
-                <li>法律法规要求</li>
-                <li>为保护我们的合法权益</li>
-                <li>紧急情况下保护用户安全</li>
+                <li>开启 iCloud 同步后，您的数据将直接存储在您个人的 Apple iCloud 云盘账户中，并在您登录同一 Apple ID 的 iPhone / iPad 设备间同步。</li>
+                <li>数据全程受 Apple iCloud 加密与安全机制保护，开发者无法访问您的 iCloud 数据。</li>
+                <li>您可随时在「设置 → 数据同步」中关闭 iCloud 同步。</li>
             </ul>
-            
-            <h2>4. 数据存储和同步</h2>
-            
-            <h3>4.1 本地存储：</h3>
+
+            <h3>3.3 本地导入与备份（所有用户免费）：</h3>
             <ul>
-                <li>您的专注记录、计划、标签等数据主要存储在您的设备本地</li>
-                <li>数据使用 SwiftData 框架加密存储</li>
+                <li>所有用户均可在「设置 → 数据同步 → 本地导入与备份」中手动导出或导入 JSON 备份文件，文件完全由您自行保管。</li>
             </ul>
-            
-            <h3>4.2 iCloud 同步（可选功能）：</h3>
+
+            <h2>4. 会员订阅与支付（StoreKit 2）</h2>
             <ul>
-                <li>如果您选择启用 iCloud 同步，您的数据会：
-                    <ul>
-                        <li>存储在您的个人 iCloud 账户中</li>
-                        <li>在您登录同一 Apple ID 的所有设备间同步</li>
-                        <li>受 Apple 的 iCloud 安全措施保护</li>
-                    </ul>
-                </li>
-                <li>您可以随时在应用设置中关闭 iCloud 同步</li>
-                <li>关闭同步不会删除已存储在 iCloud 中的数据</li>
+                <li><strong>免费版：</strong>完整提供专注计时（倒计时/正计时/番茄钟）、3 种白噪音、2 套主题、基础统计、最多 3 个专注计划与 3 个自定义标签，以及本地 JSON 导入备份。</li>
+                <li><strong>Litto PLUS 会员：</strong>提供月度订阅、年度订阅与终身买断选项，解锁全部 10 套果味特调主题、21 种白噪音、无限计划与自定义标签、应用屏蔽、完整专注洞察与 iCloud 自动同步。</li>
+                <li><strong>支付与验证：</strong>所有购买、恢复购买与兑换码均直接通过 Apple App Store（StoreKit 2）完成与校验。我们不接触也不存储您的任何支付或银行卡信息。</li>
+                <li><strong>自动续订管理：</strong>月度/年度订阅将在当前周期结束前 24 小时内自动续订，您可随时在 iOS 系统「设置 → Apple ID → 订阅」中管理或取消；退款均按 Apple App Store 政策处理。</li>
             </ul>
-            
-            <h3>4.3 数据备份：</h3>
+
+            <h2>5. 数据保留与删除</h2>
             <ul>
-                <li>您可以通过应用内的备份功能导出数据</li>
-                <li>备份文件存储在您的设备本地，您可以自行管理</li>
+                <li>您的数据保留在您的设备本地及个人 iCloud 中，直至您主动删除。</li>
+                <li>您可以随时在应用内删除单条专注记录、计划或自定义标签，或通过卸载应用彻底清除本机数据。</li>
+                <li>如需清除云端备份，请前往系统「设置 → Apple ID → iCloud → 管理储存空间」中删除 Litto 的 iCloud 数据。</li>
             </ul>
-            
-            <h2>5. 账户和认证</h2>
-            
-            <h3>5.1 可选注册：</h3>
-            <ul>
-                <li>使用本应用不需要注册账户</li>
-                <li>您可以不登录直接使用所有功能（包括购买会员）</li>
-            </ul>
-            
-            <h3>5.2 Sign in with Apple（可选）：</h3>
-            <ul>
-                <li>如果您选择使用 Sign in with Apple：
-                    <ul>
-                        <li>我们会收到 Apple 提供的匿名用户标识符</li>
-                        <li>您可以选择是否共享邮箱地址和姓名</li>
-                        <li>我们不会看到您的真实 Apple ID</li>
-                    </ul>
-                </li>
-                <li>登录主要用于：
-                    <ul>
-                        <li>在多设备间同步数据（需配合 iCloud 同步）</li>
-                        <li>恢复已购买的会员（通过 App Store 恢复）</li>
-                    </ul>
-                </li>
-                <li>您可以随时注销账户，注销不会影响已购买的会员</li>
-            </ul>
-            
-            <h3>5.3 设备标识符：</h3>
-            <ul>
-                <li>未登录用户使用设备标识符（identifierForVendor）来：
-                    <ul>
-                        <li>关联会员购买记录</li>
-                        <li>在重装应用后恢复会员状态</li>
-                    </ul>
-                </li>
-                <li>设备标识符不会用于追踪或广告目的</li>
-            </ul>
-            
-            <h2>6. 会员功能</h2>
-            
-            <h3>6.1 会员类型：</h3>
-            <ul>
-                <li><strong>免费版：</strong>提供基础的专注计时功能</li>
-                <li><strong>会员版（Litto Plus）：</strong>提供高级功能，包括：
-                    <ul>
-                        <li>无限专注记录</li>
-                        <li>高级统计数据</li>
-                        <li>自定义白噪音</li>
-                        <li>应用屏蔽功能</li>
-                        <li>iCloud 数据同步</li>
-                        <li>高级主题</li>
-                        <li>更多标签和习惯</li>
-                    </ul>
-                </li>
-            </ul>
-            
-            <h3>6.2 会员数据：</h3>
-            <ul>
-                <li>会员状态与您的 Apple ID 或设备标识符关联</li>
-                <li>会员信息存储在本地，并通过 App Store 验证</li>
-                <li>我们不会收集额外的个人信息用于会员验证</li>
-            </ul>
-            
-            <h2>7. 订阅和支付</h2>
-            
-            <h3>7.1 订阅类型：</h3>
-            <p>本应用提供以下订阅选项：</p>
-            <ul>
-                <li>月度会员（自动续期订阅）</li>
-                <li>年度会员（自动续期订阅）</li>
-                <li>终身会员（一次性购买）</li>
-            </ul>
-            
-            <h3>7.2 支付处理：</h3>
-            <ul>
-                <li>所有支付通过 Apple App Store 处理</li>
-                <li>我们不会收集或存储您的支付信息</li>
-                <li>支付信息由 Apple 安全处理</li>
-            </ul>
-            
-            <h3>7.3 自动续期：</h3>
-            <ul>
-                <li>月度/年度订阅会自动续期，除非您在订阅期结束前至少 24 小时取消</li>
-                <li>取消方式：设置 > [您的 Apple ID] > 订阅 > Litto</li>
-                <li>取消后，您可以在当前订阅期结束前继续使用会员功能</li>
-            </ul>
-            
-            <h3>7.4 退款政策：</h3>
-            <ul>
-                <li>退款请求需通过 Apple App Store 处理</li>
-                <li>根据 Apple 的退款政策，您可以在购买后 14 天内申请退款</li>
-            </ul>
-            
-            <h2>8. 数据保留和删除</h2>
-            
-            <h3>8.1 数据保留：</h3>
-            <ul>
-                <li>您的数据会一直保留在您的设备上，直到您主动删除</li>
-                <li>如果启用 iCloud 同步，数据会保留在您的 iCloud 账户中</li>
-            </ul>
-            
-            <h3>8.2 删除数据：</h3>
-            <ul>
-                <li>您可以在应用内删除单个记录、计划或标签</li>
-                <li>您可以通过应用设置清除所有本地数据</li>
-                <li>删除 iCloud 数据需要在 iCloud 设置中操作</li>
-                <li>删除账户不会自动删除已购买的会员（会员由 App Store 管理）</li>
-            </ul>
-            
-            <h3>8.3 注销账户：</h3>
-            <ul>
-                <li>如果您使用 Sign in with Apple，可以随时注销</li>
-                <li>注销后，本地数据不会自动删除</li>
-                <li>您需要手动清除应用数据</li>
-            </ul>
-            
-            <h2>9. 儿童隐私</h2>
-            <ul>
-                <li>本应用不面向 13 岁以下的儿童</li>
-                <li>我们不会故意收集 13 岁以下儿童的个人信息</li>
-                <li>如果您是家长或监护人，发现您的孩子向我们提供了个人信息，请联系我们删除</li>
-            </ul>
-            
-            <h2>10. 国际数据传输</h2>
-            <ul>
-                <li>您的数据主要存储在您的设备本地</li>
-                <li>如果使用 iCloud 同步，数据可能存储在您所在地区的 iCloud 服务器</li>
-                <li>我们不会将您的数据传输到其他地区或国家</li>
-            </ul>
-            
-            <h2>11. 数据安全</h2>
-            <p>我们采用行业标准的安全措施保护您的个人信息：</p>
-            <ul>
-                <li>数据加密存储和传输</li>
-                <li>访问控制与权限管理</li>
-                <li>定期安全审计与更新</li>
-            </ul>
-            
-            <h2>12. 您的权利</h2>
-            <p>您对自己的个人信息享有以下权利：</p>
-            <ul>
-                <li><strong>访问权：</strong>查看我们持有的您的个人信息</li>
-                <li><strong>更正权：</strong>要求更正不准确的个人信息</li>
-                <li><strong>删除权：</strong>要求删除您的个人信息</li>
-                <li><strong>限制处理权：</strong>限制我们处理您的个人信息</li>
-                <li><strong>数据可携权：</strong>获取您的个人信息副本</li>
-            </ul>
-            
-            <h2>13. 隐私政策更新</h2>
-            <ul>
-                <li>我们可能会不时更新本隐私政策</li>
-                <li>重大变更时，我们会在应用内通知您</li>
-                <li>继续使用应用即表示您接受更新后的隐私政策</li>
-            </ul>
-            
+
+            <h2>6. 儿童隐私</h2>
+            <p>本应用不面向 13 岁以下（或当地适用法律规定的最低年龄以下）的儿童，且我们不会主动收集任何儿童的个人信息。由于本应用所有数据均仅存于设备本地或用户个人 iCloud，开发者不持有任何用户个人资料。</p>
+
+            <h2>7. 隐私政策更新</h2>
+            <p>随着功能迭代或法律法规变化，我们可能会适时更新本隐私政策，并在页面顶部更新“最后更新”日期。若涉及重大变更，我们会在应用更新说明或应用内提示您。</p>
+
             <div class="contact-info">
-                <h3>14. 联系我们</h3>
-                <p>如果您对本隐私政策有任何疑问或需要行使您的权利，请通过以下方式联系我们：</p>
-                <p><strong>邮箱：</strong><a href="mailto:littochining@gmail.com">littochining@gmail.com</a></p>
+                <h3>8. 联系我们</h3>
+                <p>如果您对本隐私政策或数据安全有任何疑问，欢迎随时通过邮件联系我们：</p>
+                <p><strong>联系邮箱：</strong><a href="mailto:littochining@gmail.com">littochining@gmail.com</a></p>
             </div>
         </div>
-        
+
         <!-- 英文版本 -->
         <div id="content-en" class="lang-en">
-            <h1>Privacy Policy</h1>
-            <p class="last-updated">Last Updated: January 2026</p>
-            
+            <h1>Litto Privacy Policy</h1>
+            <p class="last-updated">Last Updated: December 2026 (Applies to Litto 2.0 and later)</p>
+
+            <div class="highlight-box">
+                <strong>Our Commitment:</strong> Litto is built local-first and privacy-first. No account registration is required, we do not operate backend servers that collect your personal data, we never sell or share your data with third parties, and we integrate zero third-party advertising or tracking SDKs.
+            </div>
+
             <h2>Introduction</h2>
-            <p>Welcome to Litto ("the App", "we", or "us"). We value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and protect your data.</p>
-            
-            <h2>1. Information We Collect</h2>
-            
-            <h3>1.1 Information You Provide:</h3>
+            <p>Welcome to Litto ("the App", "we", or "us"). We respect your privacy and are committed to protecting it. This Privacy Policy explains how Litto handles your data and system permissions when you use focus timing, statistics insights, app blocking, widgets, and cloud sync.</p>
+
+            <h2>1. Information Handled by the App</h2>
+
+            <h3>1.1 Data You Create (Stored Locally or in Your Personal iCloud):</h3>
             <ul>
-                <li><strong>Focus records:</strong> including focus duration, start time, end time, tag information</li>
-                <li><strong>Focus plans:</strong> including plan name, duration, repeat mode, tag associations</li>
-                <li><strong>Tags and habits:</strong> including tag names, colors, creation time</li>
-                <li><strong>App settings:</strong> including theme selection, language preferences, notification settings</li>
-                <li><strong>User profile (optional):</strong> If you use Sign in with Apple, we collect:
-                    <ul>
-                        <li>Apple ID identifier (anonymous)</li>
-                        <li>Display name (if you choose to share)</li>
-                        <li>Email address (if you choose to share)</li>
-                    </ul>
-                </li>
+                <li><strong>Focus Records:</strong> Focus duration, start/end timestamps, completion status, timer mode (countdown, count-up, Pomodoro), and associated tags.</li>
+                <li><strong>Focus Plans:</strong> Plan titles, timer types, target durations, Pomodoro rounds, repeat schedules, and linked tags.</li>
+                <li><strong>Tags:</strong> Custom tag names, colors, and icons.</li>
+                <li><strong>Profile (Optional):</strong> Your locally chosen display name and avatar image.</li>
+                <li><strong>App Preferences:</strong> Theme selection, Light/Dark appearance, button material style, language, white noise volume, notification, and screen-awake preferences.</li>
             </ul>
-            
-            <h3>1.2 Information Collected Automatically:</h3>
+
+            <h3>1.2 Information We Do Not Collect:</h3>
             <ul>
-                <li><strong>Device information:</strong>
-                    <ul>
-                        <li>Device model (e.g., iPhone 15 Pro)</li>
-                        <li>Operating system version (e.g., iOS 17.0)</li>
-                        <li>Device identifier (for temporary identification of non-logged-in users)</li>
-                    </ul>
-                </li>
-                <li><strong>Usage analytics:</strong>
-                    <ul>
-                        <li>Feature usage frequency</li>
-                        <li>Crash reports</li>
-                        <li>Performance metrics</li>
-                        <li>Used only to improve app performance and user experience</li>
-                    </ul>
-                </li>
+                <li>We <strong>do not</strong> collect your real name, phone number, email address, contacts, precise location, or payment card details.</li>
+                <li>We <strong>do not</strong> upload your focus records, avatar, or usage history to any developer-owned server.</li>
+                <li>We <strong>do not</strong> track you across other apps or websites, nor share data with advertisers or data brokers.</li>
             </ul>
-            
-            <h3>1.3 Information Collected Through Third-Party Services:</h3>
+
+            <h2>2. System Permissions</h2>
+            <p>Litto only requests the following permissions when you actively enable the corresponding feature, and you may revoke them at any time in iOS/iPadOS Settings:</p>
             <ul>
-                <li><strong>Apple Sign In:</strong> If you use Sign in with Apple, we receive an anonymous identifier provided by Apple</li>
-                <li><strong>iCloud (optional):</strong> If you enable iCloud sync, data is stored in your iCloud account</li>
+                <li><strong>Screen Time / Family Controls (Optional, PLUS Feature):</strong> Used solely to shield distracting apps, categories, or websites you select during focus sessions and automatically unlock them when a session ends or during Pomodoro breaks. All shielding runs strictly on-device via Apple's frameworks (FamilyControls, ManagedSettings, DeviceActivity). <strong>We cannot view, collect, or transmit your installed app list, browsing activity, or Screen Time usage data.</strong></li>
+                <li><strong>Notifications (Optional):</strong> Used strictly for local alerts when focus sessions, Pomodoro rounds, or breaks finish. No marketing notifications are sent.</li>
+                <li><strong>Photo Library (PhotosPicker, Optional):</strong> Accessed only when you explicitly choose a photo to update your local profile avatar.</li>
             </ul>
-            
-            <h2>2. How We Use Your Information</h2>
-            <p>We collect your information solely for the following purposes:</p>
+
+            <h2>3. Data Storage, Sync, and Backup</h2>
+
+            <h3>3.1 Local Storage:</h3>
             <ul>
-                <li>Provide focus timer and statistics features</li>
-                <li>Sync your data to the cloud (if you choose to use the sync feature)</li>
-                <li>Improve features and user experience</li>
-                <li>Provide technical support and customer service</li>
-                <li>Comply with legal and regulatory requirements</li>
+                <li>All focus records, plans, tags, and preferences are stored locally on your device using Apple SwiftData and an App Group sandbox container shared solely among the main app, widgets, Live Activities, and Screen Time extensions.</li>
             </ul>
-            
-            <h2>3. Sharing of Information</h2>
-            <p>We do not sell or rent your personal information. We share it only when:</p>
+
+            <h3>3.2 iCloud Auto-Sync (Optional, PLUS Feature):</h3>
             <ul>
-                <li>We have your explicit consent</li>
-                <li>Required by law or legal process</li>
-                <li>Necessary to protect our legitimate rights and interests</li>
-                <li>Needed to protect user safety in an emergency</li>
+                <li>When enabled, your data is stored directly in your personal Apple iCloud Drive container and synced across iPhone and iPad devices signed into the same Apple ID.</li>
+                <li>Your data is protected by Apple's iCloud security and encryption; we have no access to your iCloud data.</li>
+                <li>You can disable iCloud Sync at any time in Settings → Data Sync.</li>
             </ul>
-            
-            <h2>4. Data Storage and Sync</h2>
-            
-            <h3>4.1 Local Storage:</h3>
+
+            <h3>3.3 Local Backup &amp; Import (Free for Everyone):</h3>
             <ul>
-                <li>Your focus records, plans, tags, and other data are primarily stored locally on your device</li>
-                <li>Data is encrypted using the SwiftData framework</li>
+                <li>All users can manually export or restore JSON backup files under Settings → Data Sync → Local Import &amp; Backup.</li>
             </ul>
-            
-            <h3>4.2 iCloud Sync (Optional Feature):</h3>
+
+            <h2>4. Subscriptions and Payments (StoreKit 2)</h2>
             <ul>
-                <li>If you choose to enable iCloud sync, your data will:
-                    <ul>
-                        <li>Be stored in your personal iCloud account</li>
-                        <li>Sync across all devices logged in with the same Apple ID</li>
-                        <li>Be protected by Apple's iCloud security measures</li>
-                    </ul>
-                </li>
-                <li>You can turn off iCloud sync at any time in app settings</li>
-                <li>Turning off sync will not delete data already stored in iCloud</li>
+                <li><strong>Free Version:</strong> Includes core focus timer (countdown, count-up, Pomodoro), 3 white noise sounds, 2 themes, core statistics, up to 3 focus plans and 3 custom tags, and local JSON backup/restore.</li>
+                <li><strong>Litto PLUS:</strong> Available via Monthly auto-renewable subscription, Annual auto-renewable subscription, or Lifetime one-time purchase. Unlocks all 10 fruity themes, 21 white noises, unlimited plans and custom tags, App Blocking, full Focus Insights, and iCloud Auto-Sync.</li>
+                <li><strong>Payment &amp; Verification:</strong> All purchases, restorations, and offer codes are processed and verified directly through Apple App Store (StoreKit 2). We never access or store your payment information.</li>
+                <li><strong>Auto-Renewal &amp; Refunds:</strong> Monthly/Annual subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in iOS Settings → Apple ID → Subscriptions. Refund requests are handled directly by Apple under App Store policies.</li>
             </ul>
-            
-            <h3>4.3 Data Backup:</h3>
+
+            <h2>5. Data Retention and Deletion</h2>
             <ul>
-                <li>You can export data through the backup feature in the app</li>
-                <li>Backup files are stored locally on your device, and you can manage them yourself</li>
+                <li>Your data remains on your device (and your personal iCloud if enabled) until you delete it.</li>
+                <li>You can delete individual records, plans, or custom tags inside the app, or remove all local data by uninstalling Litto.</li>
+                <li>To delete iCloud data, manage Litto's storage in iOS Settings → Apple ID → iCloud → Manage Storage.</li>
             </ul>
-            
-            <h2>5. Account and Authentication</h2>
-            
-            <h3>5.1 Optional Registration:</h3>
-            <ul>
-                <li>Using this app does not require account registration</li>
-                <li>You can use all features (including purchasing membership) without logging in</li>
-            </ul>
-            
-            <h3>5.2 Sign in with Apple (Optional):</h3>
-            <ul>
-                <li>If you choose to use Sign in with Apple:
-                    <ul>
-                        <li>We receive an anonymous user identifier provided by Apple</li>
-                        <li>You can choose whether to share your email address and name</li>
-                        <li>We cannot see your real Apple ID</li>
-                    </ul>
-                </li>
-                <li>Login is mainly used for:
-                    <ul>
-                        <li>Syncing data across multiple devices (requires iCloud sync)</li>
-                        <li>Restoring purchased membership (through App Store restore)</li>
-                    </ul>
-                </li>
-                <li>You can log out at any time, and logging out will not affect your purchased membership</li>
-            </ul>
-            
-            <h3>5.3 Device Identifier:</h3>
-            <ul>
-                <li>Non-logged-in users use device identifiers (identifierForVendor) to:
-                    <ul>
-                        <li>Associate membership purchase records</li>
-                        <li>Restore membership status after reinstalling the app</li>
-                    </ul>
-                </li>
-                <li>Device identifiers are not used for tracking or advertising purposes</li>
-            </ul>
-            
-            <h2>6. Membership Features</h2>
-            
-            <h3>6.1 Membership Types:</h3>
-            <ul>
-                <li><strong>Free version:</strong> Provides basic focus timer features</li>
-                <li><strong>Membership version (Litto Plus):</strong> Provides premium features, including:
-                    <ul>
-                        <li>Unlimited focus records</li>
-                        <li>Advanced statistics</li>
-                        <li>Custom white noise</li>
-                        <li>App blocking features</li>
-                        <li>iCloud data sync</li>
-                        <li>Premium themes</li>
-                        <li>More tags and habits</li>
-                    </ul>
-                </li>
-            </ul>
-            
-            <h3>6.2 Membership Data:</h3>
-            <ul>
-                <li>Membership status is associated with your Apple ID or device identifier</li>
-                <li>Membership information is stored locally and verified through the App Store</li>
-                <li>We do not collect additional personal information for membership verification</li>
-            </ul>
-            
-            <h2>7. Subscriptions and Payments</h2>
-            
-            <h3>7.1 Subscription Types:</h3>
-            <p>This app offers the following subscription options:</p>
-            <ul>
-                <li>Monthly membership (auto-renewable subscription)</li>
-                <li>Annual membership (auto-renewable subscription)</li>
-                <li>Lifetime membership (one-time purchase)</li>
-            </ul>
-            
-            <h3>7.2 Payment Processing:</h3>
-            <ul>
-                <li>All payments are processed through the Apple App Store</li>
-                <li>We do not collect or store your payment information</li>
-                <li>Payment information is securely processed by Apple</li>
-            </ul>
-            
-            <h3>7.3 Auto-Renewal:</h3>
-            <ul>
-                <li>Monthly/annual subscriptions will automatically renew unless you cancel at least 24 hours before the end of the subscription period</li>
-                <li>To cancel: Settings > [Your Apple ID] > Subscriptions > Litto</li>
-                <li>After cancellation, you can continue using membership features until the end of the current subscription period</li>
-            </ul>
-            
-            <h3>7.4 Refund Policy:</h3>
-            <ul>
-                <li>Refund requests must be processed through the Apple App Store</li>
-                <li>According to Apple's refund policy, you can request a refund within 14 days of purchase</li>
-            </ul>
-            
-            <h2>8. Data Retention and Deletion</h2>
-            
-            <h3>8.1 Data Retention:</h3>
-            <ul>
-                <li>Your data will remain on your device until you actively delete it</li>
-                <li>If iCloud sync is enabled, data will remain in your iCloud account</li>
-            </ul>
-            
-            <h3>8.2 Data Deletion:</h3>
-            <ul>
-                <li>You can delete individual records, plans, or tags within the app</li>
-                <li>You can clear all local data through app settings</li>
-                <li>Deleting iCloud data requires operation in iCloud settings</li>
-                <li>Deleting your account will not automatically delete purchased membership (membership is managed by the App Store)</li>
-            </ul>
-            
-            <h3>8.3 Account Deletion:</h3>
-            <ul>
-                <li>If you use Sign in with Apple, you can log out at any time</li>
-                <li>After logging out, local data will not be automatically deleted</li>
-                <li>You need to manually clear app data</li>
-            </ul>
-            
-            <h2>9. Children's Privacy</h2>
-            <ul>
-                <li>This app is not directed to children under the age of 13</li>
-                <li>We do not knowingly collect personal information from children under 13</li>
-                <li>If you are a parent or guardian and discover that your child has provided us with personal information, please contact us to delete it</li>
-            </ul>
-            
-            <h2>10. International Data Transfers</h2>
-            <ul>
-                <li>Your data is primarily stored locally on your device</li>
-                <li>If iCloud sync is used, data may be stored on iCloud servers in your region</li>
-                <li>We do not transfer your data to other regions or countries</li>
-            </ul>
-            
-            <h2>11. Data Security</h2>
-            <p>We employ industry-standard safeguards to protect your information, including:</p>
-            <ul>
-                <li>Encryption for storage and transmission</li>
-                <li>Access control and permission management</li>
-                <li>Regular security reviews and updates</li>
-            </ul>
-            
-            <h2>12. Your Rights</h2>
-            <p>You have the following rights over your personal information:</p>
-            <ul>
-                <li><strong>Right of access:</strong> view the personal information we hold about you</li>
-                <li><strong>Right to rectification:</strong> request correction of inaccurate information</li>
-                <li><strong>Right to erasure:</strong> request deletion of your personal information</li>
-                <li><strong>Right to restriction:</strong> limit how we process your personal information</li>
-                <li><strong>Right to data portability:</strong> obtain a copy of your personal information</li>
-            </ul>
-            
-            <h2>13. Privacy Policy Updates</h2>
-            <ul>
-                <li>We may update this Privacy Policy from time to time</li>
-                <li>We will notify you in the app when there are significant changes</li>
-                <li>Continued use of the app indicates your acceptance of the updated Privacy Policy</li>
-            </ul>
-            
+
+            <h2>6. Children's Privacy</h2>
+            <p>Litto is not directed to children under 13 (or the minimum age required by local law), and we do not knowingly collect personal information from children. Because all app data stays on-device or in the user's personal iCloud, we do not hold personal information on any server.</p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Changes will be reflected by updating the "Last Updated" date at the top of this page.</p>
+
             <div class="contact-info">
-                <h3>14. Contact Us</h3>
-                <p>If you have any questions about this Privacy Policy or need to exercise your rights, contact us at:</p>
+                <h3>8. Contact Us</h3>
+                <p>If you have any questions about this Privacy Policy or your data, please contact us at:</p>
                 <p><strong>Email:</strong> <a href="mailto:littochining@gmail.com">littochining@gmail.com</a></p>
             </div>
         </div>
     </div>
-    
+
     <script>
         function switchLanguage(lang) {
-            // 隐藏所有内容
             document.getElementById('content-zh').style.display = 'none';
             document.getElementById('content-en').style.display = 'none';
-            
-            // 移除所有按钮的active类
             document.getElementById('btn-zh').classList.remove('active');
             document.getElementById('btn-en').classList.remove('active');
-            
-            // 显示选中的语言内容
+
             if (lang === 'zh') {
                 document.getElementById('content-zh').style.display = 'block';
                 document.getElementById('btn-zh').classList.add('active');
@@ -697,17 +359,19 @@
                 document.getElementById('btn-en').classList.add('active');
                 document.documentElement.lang = 'en';
             }
-            
-            // 保存语言偏好到localStorage
+
             localStorage.setItem('preferredLanguage', lang);
         }
-        
-        // 页面加载时恢复语言偏好
+
         window.addEventListener('DOMContentLoaded', function() {
-            const savedLang = localStorage.getItem('preferredLanguage') || 'zh';
-            switchLanguage(savedLang);
+            const savedLang = localStorage.getItem('preferredLanguage');
+            if (savedLang) {
+                switchLanguage(savedLang);
+            } else {
+                const browserLang = (navigator.language || '').toLowerCase();
+                switchLanguage(browserLang.startsWith('zh') ? 'zh' : 'en');
+            }
         });
     </script>
 </body>
 </html>
-
